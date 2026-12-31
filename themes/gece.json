@@ -1,0 +1,38 @@
+{
+  "id": "gece",
+  "name": "Gece Mavisi",
+  "bg": "#0D1321",
+  "text": "#F4F6FB",
+  "bg2": "#19223A",
+  "text2": "#A3AEC6",
+  "accents": [
+    "#5B8CFF",
+    "#2ED9C3",
+    "#FFC857",
+    "#FF6B8B",
+    "#A78BFA",
+    "#5FD0F5"
+  ],
+  "link": "#5B8CFF",
+  "headingFont": "Sora",
+  "bodyFont": "Inter",
+  "background": {
+    "kind": "Solid",
+    "color": "bg",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "shapeFill": {
+    "kind": "Solid",
+    "color": "accent1",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "titleSize": 36,
+  "subtitleSize": 20,
+  "bodySize": 18,
+  "titleBold": true,
+  "chartColors": []
+}

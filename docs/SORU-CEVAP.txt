@@ -1,0 +1,53 @@
+SLIDEGENIUS - KISA SORU CEVAP
+=============================
+
+S: SlideGenius nedir?
+C: Windows için sunum hazırlama programı. Slayt tasarlıyor, canlandırıyor, sunuyor ve PowerPoint'e aktarıyor.
+
+S: Neden yaptın?
+C: Tasarım, grafik ve sunum için ayrı araçlar açmak gerekiyordu. Hepsini internetsiz çalışan tek programda topladım.
+
+S: Hangi teknolojileri kullandın?
+C: C#, .NET 10, arayüz için Avalonia, çizim için SkiaSharp, PowerPoint dosyaları için Open XML SDK, video için LibVLC, kurulum için NSIS.
+
+S: Neden WPF değil de Avalonia?
+C: Ekran, PNG ve PDF aynı Skia çizim kodundan geçiyor. Ekranda ne görüyorsan çıktıda onu alıyorsun. Ekransız test etmek de kolay.
+
+S: İçinde neler var?
+C: Slayt editörü, 30 şablon, 16 tema, tablo, 7 grafik türü, 11 diyagram türü, 2.200'den fazla ikon, animasyon, ses, video ve sunucu görünümü.
+
+S: PowerPoint'e aktarınca slaytlar resme mi dönüşüyor?
+C: Hayır. Metin, şekil, tablo ve grafikler düzenlenebilir kalıyor. Grafiklerin içinde Excel verisi de var.
+
+S: Aktarılan dosyanın doğru olduğunu nereden biliyorsun?
+C: Program yazdığı dosyayı yeniden açıp şemasını, slayt sayısını, metinleri ve animasyonları denetliyor. Ayrıca LibreOffice ile karşılaştırdım.
+
+S: Mimarisi nasıl?
+C: Yedi parça var: model, çizim, PowerPoint, tasarım, altyapı, yapay zekâ ve arayüz. Model arayüzü bilmiyor, bu yüzden ayrı test edilebiliyor.
+
+S: Geri alma nasıl çalışıyor?
+C: Yalnız değişen slaytın önceki ve sonraki hâlini saklıyorum. Büyük sunumda da hızlı kalıyor.
+
+S: Program çökerse ne oluyor?
+C: Birkaç saniyede bir kurtarma kopyası alınıyor. Yeniden açınca "kurtar" seçeneği çıkıyor. Sürüm geçmişi de var.
+
+S: Yapay zekâ var mı?
+C: Var ama isteğe bağlı. 20 görevin 16'sı internetsiz, kurallarla da çalışıyor. İstersen Gemini, Groq, OpenRouter veya Ollama bağlanıyor.
+
+S: Veriler internete gidiyor mu?
+C: Kendiliğinden gitmiyor. Bulut servisine metin gitmeden önce tam içerik gösteriliyor ve onay isteniyor. API anahtarı Windows'ta şifreli saklanıyor.
+
+S: Nasıl test ettin?
+C: 42 otomatik testle 45 senaryoyu denedim. Testler gerçek pencereye tıklıyor ve yazıyor. 27 gerçek PPTX dosyası ve 300 slaytlık bir sunum da denendi.
+
+S: En çok nerede zorlandın?
+C: Metnin PowerPoint ile aynı yerden satır atlaması ve animasyonların PPTX biçimine doğru yazılması.
+
+S: Eksikleri neler?
+C: Daktilo ve zıplama efektleri PowerPoint'e aktarılmıyor. SmartArt ve bazı WordArt efektleri içe aktarırken sadeleşiyor. Program bunları raporda söylüyor.
+
+S: Bilgisayarda ne gerekiyor?
+C: Windows 10 veya 11, 64 bit. Setup dosyası gereken her şeyi içeriyor.
+
+S: Kod nerede?
+C: github.com/furkantr1923/SlideGenius. İncelemek serbest, izinsiz kullanmak yasak; tüm hakları saklı.

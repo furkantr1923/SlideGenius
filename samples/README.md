@@ -1,0 +1,2 @@
+- `SlideGenius-Sunum`: projeyi anlatan sunum; SlideGenius ile üretildi (`.sgx`, `.pptx`, `.pdf`)
+- `Bilanco.sgx`, `Atolye.sgx`: açıp deneyebileceğin örnek projeler

@@ -1,0 +1,21 @@
+SlideGenius içinde kullanılan üçüncü taraf bileşenler
+=====================================================
+Avalonia 11.3 ........................ MIT
+SkiaSharp / HarfBuzzSharp ............ MIT (Skia: BSD-3-Clause)
+Svg.Skia ............................. MIT
+Open XML SDK ......................... MIT
+Magick.NET ........................... Apache-2.0 (ImageMagick lisansı)
+PdfPig ............................... Apache-2.0
+WeCantSpell.Hunspell ................. MPL-1.1 / LGPL-2.1 / GPL-2.0 (üçlü lisans)
+LibVLCSharp, libVLC .................. LGPL-2.1-or-later (ayrı DLL olarak dağıtılır, değiştirilmemiştir; bazı eklentiler GPL-2.0-or-later). Kaynak: https://code.videolan.org
+.NET çalışma zamanı .................. MIT
+Türkçe Hunspell sözlüğü .............. resources/dictionaries/LICENSE-tr_TR.txt
+İngilizce Hunspell sözlüğü ........... resources/dictionaries/LICENSE-en_US.txt
+Lucide ikonları ...................... ISC (Feather kaynaklı bölüm MIT)
+Hazır şekil tanımları ................ ECMA-376 presetShapeDefinitions, Apache POI dağıtımı (Apache-2.0)
+Yazı tipleri ......................... SIL Open Font License 1.1 (metin: https://openfontlicense.org)
+  Archivo, Archivo Black, Barlow Condensed, DM Sans, DM Serif Display, Fraunces, Inter, JetBrains Mono, Lora, Manrope,
+  Oswald, Outfit, Playfair Display, Plus Jakarta Sans, Poppins, Roboto Slab, Sora, Space Grotesk
+Galeri görselleri .................... SlideGenius için tools/generate_gallery.py ile üretildi.
+
+Bu bileşenlerin lisansları kendi sahiplerine aittir. SlideGenius'un kendi kaynak kodu için LICENSE dosyasına bak.

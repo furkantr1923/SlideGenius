@@ -1,0 +1,38 @@
+{
+  "id": "adacayi",
+  "name": "Adaçayı",
+  "bg": "#F6F5EF",
+  "text": "#23312A",
+  "bg2": "#E7EADF",
+  "text2": "#5F6F65",
+  "accents": [
+    "#3F6F55",
+    "#C98A4B",
+    "#8FAE7E",
+    "#B4533C",
+    "#5C7F92",
+    "#D9B75C"
+  ],
+  "link": "#3F6F55",
+  "headingFont": "Fraunces",
+  "bodyFont": "DM Sans",
+  "background": {
+    "kind": "Solid",
+    "color": "bg",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "shapeFill": {
+    "kind": "Solid",
+    "color": "accent1",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "titleSize": 36,
+  "subtitleSize": 20,
+  "bodySize": 18,
+  "titleBold": true,
+  "chartColors": []
+}

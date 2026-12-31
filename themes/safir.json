@@ -1,0 +1,38 @@
+{
+  "id": "safir",
+  "name": "Safir",
+  "bg": "#FFFFFF",
+  "text": "#141B2D",
+  "bg2": "#F1F4FA",
+  "text2": "#5A6478",
+  "accents": [
+    "#2F5BEA",
+    "#00A39A",
+    "#F5A524",
+    "#E5446D",
+    "#7A5AF8",
+    "#2AA7DE"
+  ],
+  "link": "#2F5BEA",
+  "headingFont": "Poppins",
+  "bodyFont": "Inter",
+  "background": {
+    "kind": "Solid",
+    "color": "bg",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "shapeFill": {
+    "kind": "Solid",
+    "color": "accent1",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "titleSize": 36,
+  "subtitleSize": 20,
+  "bodySize": 18,
+  "titleBold": true,
+  "chartColors": []
+}

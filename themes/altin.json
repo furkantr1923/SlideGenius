@@ -1,0 +1,38 @@
+{
+  "id": "altin",
+  "name": "Altın",
+  "bg": "#14110C",
+  "text": "#F8F1E0",
+  "bg2": "#241E15",
+  "text2": "#B9AC93",
+  "accents": [
+    "#D9A441",
+    "#E8D5A3",
+    "#A9764A",
+    "#7FA99B",
+    "#C96F5B",
+    "#8C93B5"
+  ],
+  "link": "#D9A441",
+  "headingFont": "DM Serif Display",
+  "bodyFont": "DM Sans",
+  "background": {
+    "kind": "Solid",
+    "color": "bg",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "shapeFill": {
+    "kind": "Solid",
+    "color": "accent1",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "titleSize": 36,
+  "subtitleSize": 20,
+  "bodySize": 18,
+  "titleBold": false,
+  "chartColors": []
+}

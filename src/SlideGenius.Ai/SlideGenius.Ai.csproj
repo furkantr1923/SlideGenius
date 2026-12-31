@@ -1,0 +1,3 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup><ProjectReference Include="..\SlideGenius.Design\SlideGenius.Design.csproj" /><ProjectReference Include="..\SlideGenius.Infrastructure\SlideGenius.Infrastructure.csproj" /></ItemGroup>
+</Project>

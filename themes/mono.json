@@ -1,0 +1,38 @@
+{
+  "id": "mono",
+  "name": "Siyah Beyaz",
+  "bg": "#FFFFFF",
+  "text": "#0A0A0A",
+  "bg2": "#F2F2F2",
+  "text2": "#6B6B6B",
+  "accents": [
+    "#0A0A0A",
+    "#FF4B1F",
+    "#8A8A8A",
+    "#3C3C3C",
+    "#C4C4C4",
+    "#5E5E5E"
+  ],
+  "link": "#0A0A0A",
+  "headingFont": "Space Grotesk",
+  "bodyFont": "Inter",
+  "background": {
+    "kind": "Solid",
+    "color": "bg",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "shapeFill": {
+    "kind": "Solid",
+    "color": "accent1",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "titleSize": 36,
+  "subtitleSize": 20,
+  "bodySize": 18,
+  "titleBold": true,
+  "chartColors": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "orman",
+  "name": "Orman",
+  "bg": "#10201A",
+  "text": "#F1F6EE",
+  "bg2": "#1C332A",
+  "text2": "#A9BFB2",
+  "accents": [
+    "#A6CE5A",
+    "#F0B95B",
+    "#4FB89A",
+    "#E8795A",
+    "#7FC8E0",
+    "#D8E3A2"
+  ],
+  "link": "#A6CE5A",
+  "headingFont": "Manrope",
+  "bodyFont": "Manrope",
+  "background": {
+    "kind": "Solid",
+    "color": "bg",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "shapeFill": {
+    "kind": "Solid",
+    "color": "accent1",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "titleSize": 36,
+  "subtitleSize": 20,
+  "bodySize": 18,
+  "titleBold": true,
+  "chartColors": []
+}

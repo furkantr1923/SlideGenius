@@ -1,0 +1,38 @@
+{
+  "id": "okyanus",
+  "name": "Okyanus",
+  "bg": "#F3FAFB",
+  "text": "#0B2B36",
+  "bg2": "#DDF0F2",
+  "text2": "#4E6E78",
+  "accents": [
+    "#0B7285",
+    "#F08C46",
+    "#22B8A6",
+    "#E15554",
+    "#4D6FD8",
+    "#F2C94C"
+  ],
+  "link": "#0B7285",
+  "headingFont": "Manrope",
+  "bodyFont": "DM Sans",
+  "background": {
+    "kind": "Solid",
+    "color": "bg",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "shapeFill": {
+    "kind": "Solid",
+    "color": "accent1",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "titleSize": 36,
+  "subtitleSize": 20,
+  "bodySize": 18,
+  "titleBold": true,
+  "chartColors": []
+}

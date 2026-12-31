@@ -1,0 +1,38 @@
+{
+  "id": "seker",
+  "name": "Şeker",
+  "bg": "#FFF6FB",
+  "text": "#3A1A3E",
+  "bg2": "#FFE3F1",
+  "text2": "#7F5C84",
+  "accents": [
+    "#E0439A",
+    "#6A5AF9",
+    "#FF9A3D",
+    "#17BEBB",
+    "#F15BB5",
+    "#FEC84B"
+  ],
+  "link": "#E0439A",
+  "headingFont": "Outfit",
+  "bodyFont": "Outfit",
+  "background": {
+    "kind": "Solid",
+    "color": "bg",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "shapeFill": {
+    "kind": "Solid",
+    "color": "accent1",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "titleSize": 36,
+  "subtitleSize": 20,
+  "bodySize": 18,
+  "titleBold": true,
+  "chartColors": []
+}

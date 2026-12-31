@@ -1,0 +1,38 @@
+{
+  "id": "lavanta",
+  "name": "Lavanta",
+  "bg": "#FBFAFF",
+  "text": "#231D3B",
+  "bg2": "#EDE9FB",
+  "text2": "#6A6386",
+  "accents": [
+    "#6C4CE0",
+    "#E06CB4",
+    "#3FB6C9",
+    "#F2A65A",
+    "#5D86F0",
+    "#6CC08B"
+  ],
+  "link": "#6C4CE0",
+  "headingFont": "Plus Jakarta Sans",
+  "bodyFont": "Plus Jakarta Sans",
+  "background": {
+    "kind": "Solid",
+    "color": "bg",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "shapeFill": {
+    "kind": "Solid",
+    "color": "accent1",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "titleSize": 36,
+  "subtitleSize": 20,
+  "bodySize": 18,
+  "titleBold": true,
+  "chartColors": []
+}

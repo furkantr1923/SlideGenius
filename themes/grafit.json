@@ -1,0 +1,38 @@
+{
+  "id": "grafit",
+  "name": "Grafit",
+  "bg": "#17181C",
+  "text": "#F3F3F1",
+  "bg2": "#25272E",
+  "text2": "#A9ACB5",
+  "accents": [
+    "#F2C14E",
+    "#4FB0C6",
+    "#F78154",
+    "#7BC47F",
+    "#B08BE0",
+    "#E5E7EB"
+  ],
+  "link": "#F2C14E",
+  "headingFont": "Archivo",
+  "bodyFont": "Archivo",
+  "background": {
+    "kind": "Solid",
+    "color": "bg",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "shapeFill": {
+    "kind": "Solid",
+    "color": "accent1",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "titleSize": 36,
+  "subtitleSize": 20,
+  "bodySize": 18,
+  "titleBold": true,
+  "chartColors": []
+}

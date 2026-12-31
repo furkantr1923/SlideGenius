@@ -1,0 +1,38 @@
+{
+  "id": "neon",
+  "name": "Neon",
+  "bg": "#0A0A12",
+  "text": "#F5F5FF",
+  "bg2": "#171728",
+  "text2": "#A5A5C0",
+  "accents": [
+    "#B4FF39",
+    "#7C5CFF",
+    "#00E0FF",
+    "#FF3D9A",
+    "#FFD23F",
+    "#FF7849"
+  ],
+  "link": "#B4FF39",
+  "headingFont": "Space Grotesk",
+  "bodyFont": "Space Grotesk",
+  "background": {
+    "kind": "Solid",
+    "color": "bg",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "shapeFill": {
+    "kind": "Solid",
+    "color": "accent1",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "titleSize": 36,
+  "subtitleSize": 20,
+  "bodySize": 18,
+  "titleBold": true,
+  "chartColors": []
+}

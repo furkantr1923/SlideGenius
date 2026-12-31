@@ -1,0 +1,38 @@
+{
+  "id": "kahve",
+  "name": "Kahve",
+  "bg": "#FAF5EF",
+  "text": "#33231A",
+  "bg2": "#EFE3D5",
+  "text2": "#7A6556",
+  "accents": [
+    "#8C5A3C",
+    "#D9914E",
+    "#5B7553",
+    "#B5483A",
+    "#3F5E6B",
+    "#CDAA7D"
+  ],
+  "link": "#8C5A3C",
+  "headingFont": "Roboto Slab",
+  "bodyFont": "DM Sans",
+  "background": {
+    "kind": "Solid",
+    "color": "bg",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "shapeFill": {
+    "kind": "Solid",
+    "color": "accent1",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "titleSize": 36,
+  "subtitleSize": 20,
+  "bodySize": 18,
+  "titleBold": true,
+  "chartColors": []
+}

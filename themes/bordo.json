@@ -1,0 +1,38 @@
+{
+  "id": "bordo",
+  "name": "Bordo Klasik",
+  "bg": "#FFFDF9",
+  "text": "#2A1719",
+  "bg2": "#F3EADF",
+  "text2": "#6E5A55",
+  "accents": [
+    "#7B1E32",
+    "#B98B3E",
+    "#2F4B5C",
+    "#6B7F4F",
+    "#A4583A",
+    "#8C7B75"
+  ],
+  "link": "#7B1E32",
+  "headingFont": "Playfair Display",
+  "bodyFont": "Lora",
+  "background": {
+    "kind": "Solid",
+    "color": "bg",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "shapeFill": {
+    "kind": "Solid",
+    "color": "accent1",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "titleSize": 36,
+  "subtitleSize": 20,
+  "bodySize": 18,
+  "titleBold": true,
+  "chartColors": []
+}

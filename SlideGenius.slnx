@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SlideGenius.Ai/SlideGenius.Ai.csproj" />
+    <Project Path="src/SlideGenius.App/SlideGenius.App.csproj" />
+    <Project Path="src/SlideGenius.Core/SlideGenius.Core.csproj" />
+    <Project Path="src/SlideGenius.Design/SlideGenius.Design.csproj" />
+    <Project Path="src/SlideGenius.Infrastructure/SlideGenius.Infrastructure.csproj" />
+    <Project Path="src/SlideGenius.Pptx/SlideGenius.Pptx.csproj" />
+    <Project Path="src/SlideGenius.Rendering/SlideGenius.Rendering.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SlideGenius.Tests/SlideGenius.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/Ornekler/Ornekler.csproj" />
+  </Folder>
+</Solution>

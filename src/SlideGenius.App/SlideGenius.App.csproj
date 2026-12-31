@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType><AssemblyName>SlideGenius</AssemblyName><RootNamespace>SlideGenius.App</RootNamespace><ApplicationIcon>Assets/slidegenius.ico</ApplicationIcon><ApplicationManifest>app.manifest</ApplicationManifest><AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault><Description>Profesyonel sunum tasarım stüdyosu</Description><DebugType>embedded</DebugType><VlcWindowsX86Enabled>false</VlcWindowsX86Enabled><VlcWindowsARM64Enabled>false</VlcWindowsARM64Enabled><SatelliteResourceLanguages>tr;en</SatelliteResourceLanguages>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="11.3.24" /><PackageReference Include="Avalonia.Desktop" Version="11.3.24" /><PackageReference Include="Avalonia.Themes.Fluent" Version="11.3.24" /><PackageReference Include="Avalonia.Controls.ColorPicker" Version="11.3.24" /><PackageReference Include="Avalonia.Skia" Version="11.3.24" />
+    <PackageReference Include="LibVLCSharp" Version="3.10.2" /><PackageReference Include="VideoLAN.LibVLC.Windows" Version="3.0.23.1" Condition="'$(RuntimeIdentifier)' == 'win-x64'" />
+    <Content Include="..\..\resources\LISANSLAR.txt" Link="LISANSLAR.txt" CopyToOutputDirectory="PreserveNewest" /><Content Include="..\..\resources\dictionaries\LICENSE-*.txt" Link="resources\dictionaries\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" /><Content Include="..\..\resources\fonts\*.txt" Link="resources\fonts\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <ProjectReference Include="..\SlideGenius.Ai\SlideGenius.Ai.csproj" />
+    <AvaloniaResource Include="Assets\**" />
+    <Content Include="..\..\resources\fonts\*.ttf" Link="resources\fonts\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" /><Content Include="..\..\resources\gallery\*.jpg" Link="resources\gallery\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" /><Content Include="..\..\resources\dictionaries\*.gz" Link="resources\dictionaries\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" /><Content Include="..\..\resources\lang\*.json" Link="resources\lang\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,27 @@
+<Application xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="SlideGenius.App.App" RequestedThemeVariant="Dark">
+  <Application.Resources><ResourceDictionary><ResourceDictionary.ThemeDictionaries>
+    <ResourceDictionary x:Key="Dark"><SolidColorBrush x:Key="Bg0">#0F1013</SolidColorBrush><SolidColorBrush x:Key="Bg1">#17181D</SolidColorBrush><SolidColorBrush x:Key="Bg2">#202228</SolidColorBrush><SolidColorBrush x:Key="Bg3">#2B2D35</SolidColorBrush><SolidColorBrush x:Key="Line">#2C2E36</SolidColorBrush><SolidColorBrush x:Key="Fg">#F1F1F3</SolidColorBrush><SolidColorBrush x:Key="Fg2">#A3A6B1</SolidColorBrush><SolidColorBrush x:Key="Acc">#FF6B3D</SolidColorBrush><SolidColorBrush x:Key="AccSoft">#38FF6B3D</SolidColorBrush><SolidColorBrush x:Key="Work">#0A0B0D</SolidColorBrush></ResourceDictionary>
+    <ResourceDictionary x:Key="Light"><SolidColorBrush x:Key="Bg0">#F3F3F5</SolidColorBrush><SolidColorBrush x:Key="Bg1">#FFFFFF</SolidColorBrush><SolidColorBrush x:Key="Bg2">#F2F2F5</SolidColorBrush><SolidColorBrush x:Key="Bg3">#E4E5EA</SolidColorBrush><SolidColorBrush x:Key="Line">#DFE0E6</SolidColorBrush><SolidColorBrush x:Key="Fg">#1A1B20</SolidColorBrush><SolidColorBrush x:Key="Fg2">#636774</SolidColorBrush><SolidColorBrush x:Key="Acc">#DB4A1D</SolidColorBrush><SolidColorBrush x:Key="AccSoft">#26DB4A1D</SolidColorBrush><SolidColorBrush x:Key="Work">#DCDDE3</SolidColorBrush></ResourceDictionary>
+  </ResourceDictionary.ThemeDictionaries></ResourceDictionary></Application.Resources>
+  <Application.Styles>
+    <FluentTheme DensityStyle="Compact"><FluentTheme.Palettes><ColorPaletteResources x:Key="Dark" Accent="#FF6B3D"/><ColorPaletteResources x:Key="Light" Accent="#DB4A1D"/></FluentTheme.Palettes></FluentTheme>
+    <StyleInclude Source="avares://Avalonia.Controls.ColorPicker/Themes/Fluent/Fluent.xaml"/>
+    <Style Selector="Window"><Setter Property="FontFamily" Value="{DynamicResource UiFont}"/><Setter Property="FontSize" Value="13"/><Setter Property="Background" Value="{DynamicResource Bg0}"/><Setter Property="Foreground" Value="{DynamicResource Fg}"/></Style>
+    <Style Selector="Button.t"><Setter Property="Background" Value="Transparent"/><Setter Property="Padding" Value="8,6"/><Setter Property="CornerRadius" Value="6"/><Setter Property="BorderThickness" Value="0"/><Setter Property="Foreground" Value="{DynamicResource Fg}"/></Style>
+    <Style Selector="Button.t:pointerover /template/ ContentPresenter"><Setter Property="Background" Value="{DynamicResource Bg3}"/></Style>
+    <Style Selector="Button.on"><Setter Property="Background" Value="{DynamicResource AccSoft}"/></Style>
+    <Style Selector="Button.p"><Setter Property="Background" Value="{DynamicResource Acc}"/><Setter Property="Foreground" Value="White"/><Setter Property="Padding" Value="14,8"/><Setter Property="CornerRadius" Value="7"/><Setter Property="FontWeight" Value="SemiBold"/></Style>
+    <Style Selector="Button.p:pointerover /template/ ContentPresenter"><Setter Property="Background" Value="{DynamicResource Acc}"/><Setter Property="Opacity" Value=".88"/><Setter Property="TextElement.Foreground" Value="White"/></Style>
+    <Style Selector="Button.s"><Setter Property="Background" Value="{DynamicResource Bg2}"/><Setter Property="Padding" Value="12,8"/><Setter Property="CornerRadius" Value="7"/></Style>
+    <Style Selector="Button.card"><Setter Property="Background" Value="{DynamicResource Bg1}"/><Setter Property="BorderBrush" Value="{DynamicResource Line}"/><Setter Property="BorderThickness" Value="1"/><Setter Property="CornerRadius" Value="10"/><Setter Property="Padding" Value="0"/><Setter Property="HorizontalContentAlignment" Value="Stretch"/></Style>
+    <Style Selector="Button.card:pointerover /template/ ContentPresenter"><Setter Property="Background" Value="{DynamicResource Bg2}"/><Setter Property="BorderBrush" Value="{DynamicResource Acc}"/></Style>
+    <Style Selector="TextBlock.dim"><Setter Property="Foreground" Value="{DynamicResource Fg2}"/></Style>
+    <Style Selector="ToolTip"><Setter Property="FontSize" Value="12"/></Style>
+    <Style Selector="NumericUpDown, ComboBox, TextBox"><Setter Property="FontSize" Value="12.5"/><Setter Property="MinHeight" Value="28"/></Style>
+    <Style Selector="Button.card:disabled /template/ ContentPresenter, Button.t:disabled /template/ ContentPresenter"><Setter Property="Background" Value="Transparent"/></Style>
+    <Style Selector="Button.card:disabled, Button.t:disabled"><Setter Property="Opacity" Value="0.45"/></Style>
+    <Style Selector="NumericUpDown"><Setter Property="VerticalContentAlignment" Value="Center"/></Style>
+    <Style Selector="TextBox"><Setter Property="VerticalContentAlignment" Value="Center"/></Style>
+    <Style Selector="TextBox[AcceptsReturn=True]"><Setter Property="VerticalContentAlignment" Value="Top"/></Style>
+  </Application.Styles>
+</Application>

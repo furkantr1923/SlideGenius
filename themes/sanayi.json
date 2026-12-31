@@ -1,0 +1,38 @@
+{
+  "id": "sanayi",
+  "name": "Sanayi",
+  "bg": "#EFEDE8",
+  "text": "#1E2225",
+  "bg2": "#DEDAD1",
+  "text2": "#5D6266",
+  "accents": [
+    "#E8590C",
+    "#1D4E68",
+    "#F2B705",
+    "#3E7C59",
+    "#8D3B3B",
+    "#7E8B91"
+  ],
+  "link": "#E8590C",
+  "headingFont": "Oswald",
+  "bodyFont": "Archivo",
+  "background": {
+    "kind": "Solid",
+    "color": "bg",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "shapeFill": {
+    "kind": "Solid",
+    "color": "accent1",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "titleSize": 36,
+  "subtitleSize": 20,
+  "bodySize": 18,
+  "titleBold": true,
+  "chartColors": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "akademi",
+  "name": "Akademi",
+  "bg": "#FFFFFF",
+  "text": "#1A2238",
+  "bg2": "#EEF1F6",
+  "text2": "#586077",
+  "accents": [
+    "#1F3A68",
+    "#B8860B",
+    "#4A7C74",
+    "#A23E48",
+    "#6B5B95",
+    "#7C8DA6"
+  ],
+  "link": "#1F3A68",
+  "headingFont": "Lora",
+  "bodyFont": "Inter",
+  "background": {
+    "kind": "Solid",
+    "color": "bg",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "shapeFill": {
+    "kind": "Solid",
+    "color": "accent1",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "titleSize": 36,
+  "subtitleSize": 20,
+  "bodySize": 18,
+  "titleBold": true,
+  "chartColors": []
+}

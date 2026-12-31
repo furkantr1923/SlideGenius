@@ -1,0 +1,38 @@
+{
+  "id": "mercan",
+  "name": "Mercan",
+  "bg": "#FFF8F4",
+  "text": "#2B1D24",
+  "bg2": "#FFE8DD",
+  "text2": "#7B6069",
+  "accents": [
+    "#F2545B",
+    "#19647E",
+    "#FFB45C",
+    "#28AFB0",
+    "#8E5AA8",
+    "#5C80BC"
+  ],
+  "link": "#F2545B",
+  "headingFont": "Outfit",
+  "bodyFont": "DM Sans",
+  "background": {
+    "kind": "Solid",
+    "color": "bg",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "shapeFill": {
+    "kind": "Solid",
+    "color": "accent1",
+    "angle": 0,
+    "radial": false,
+    "imageAlpha": 100
+  },
+  "titleSize": 36,
+  "subtitleSize": 20,
+  "bodySize": 18,
+  "titleBold": true,
+  "chartColors": []
+}
